@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medit"
+version = "0.0.1"
+description = "Terminal editor for Python, C++, LaTeX and text"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = ["prompt_toolkit>=3.0.52,<4", "Pygments>=2.15,<3"]
+
+[project.scripts]
+medit = "medit:main"
+
+[tool.setuptools]
+py-modules = ["medit"]
